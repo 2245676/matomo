@@ -1,3 +1,8 @@
+# 分析访客
+
+基于 Matomo 开源网站分析平台的中文二次开发版本。界面默认简体中文。
+上游项目：matomo-org/matomo（GPL-3.0 开源许可）。
+
 # Matomo (formerly Piwik) - matomo.org
 
 [![Latest Stable Version](https://poser.pugx.org/matomo/matomo/v/stable)](https://matomo.org/download/)
